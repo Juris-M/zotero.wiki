@@ -28,6 +28,6 @@ Particles are recognized when either of two conditions is satisfied:
 * Leading *lowercase* elements on the "last name" field and trailing *lowercase* elements on the "first name" field are *always* treated as particles. These are referred to as the "core particles" of an entry.
 * The (possibly empty) set of "core particles" will be extended to include further elements if, and only if, the extended set matches an internal list of particles held by Zotero.
 
-A match to the internal list is referred to as a **specified particle set**. In this case, the non-dropping/dropping classification of specified particle sets is limited to the known possibilities for the matched set, and **No particle** combinations are included in the menu.
+A match to the internal list is referred to as a **specified particle set**. In this case, the non-dropping/dropping classifications offered in the menu are limited to the known possibilities for the matched set, and **No particle** combinations are included.
 
 A set of "core particles" that fails to match the list is referred to as an **unspecified particle set**. In this case, all possible combinations of the core particles are presented in the menu, but the **No particle** combinations (i.e. uppercase forms) are omitted.
