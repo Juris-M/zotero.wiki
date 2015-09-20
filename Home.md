@@ -30,4 +30,4 @@ Particles are recognized when either of two conditions is satisfied:
 
 A match to the internal list is referred to as a **specified particle set**. In this case, the non-dropping/dropping classification of specified particle sets is limited to the known possibilities for the matched set, and **No particle** combinations are included in the menu.
 
-A set of "core particles" that fails to match the list is referred to as an **unspecified particle set**. In this case, all possible combinations of the core particles are presented in the menu, but all **No particle** combinations combinations (i.e. uppercase forms) are omitted.
+A set of "core particles" that fails to match the list is referred to as an **unspecified particle set**. In this case, all possible combinations of the core particles are presented in the menu, but the **No particle** combinations (i.e. uppercase forms) are omitted.
