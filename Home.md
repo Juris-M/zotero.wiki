@@ -19,7 +19,7 @@ Item creator fields in Zotero two-field mode have an **Adjust Particles** option
 * **Non-dropping particle:** The "last name" field contains at least one non-dropping particle
 * **Dropping particle:** All particles are in the "first name" field, as dropping particles
 * **No particle:** The first element (or all elements) of a non-dropping particle set is capitalized. In this case, the CSL processor will not treat the element as a name particle when generating citations.
-* **Fixed surname:** The "last name" field, including leading lowercase elements, is enclosed in double quotes. As indicated above, the name is treated as a fixed unit, and the lowercase elements will always be included, both when sorting names and when generating citations.
+* **Fixed surname:** The "last name" field, including leading lowercase elements, is enclosed in double quotes. As indicated above, such a surname is treated as a fixed unit, and the lowercase elements will always be included, both when sorting names and when generating citations.
 
 ## Particle recognition and the context menu
 
