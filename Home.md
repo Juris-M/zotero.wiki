@@ -26,7 +26,7 @@ Item creator fields in Zotero two-field mode have an **Adjust Particles** option
 Particles are recognized when either of two conditions is satisfied:
 
 * Leading *lowercase* elements on the "last name" field and trailing *lowercase* elements on the "first name" field are *always* treated as particles. These are referred to as the "core particles" of an entry.
-* The (possibly empty) set of "core particles" will be extended to further elements, if the extended set matches an internal list of particles held by Zotero.
+* The (possibly empty) set of "core particles" will be extended to include further elements if, and only if, the extended set matches an internal list of particles held by Zotero.
 
 A match to the internal list is referred to as a **specified particle set**. In this case, the non-dropping/dropping classification of specified particle sets is limited to the known possibilities for the matched set, and **No particle** combinations are included in the menu.
 
